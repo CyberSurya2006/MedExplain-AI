@@ -1,0 +1,5 @@
+{
+  "name": "MedExplain AI",
+  "description": "An AI-powered assistant that reads medical reports (PDF/Images) and explains them in simple, reassuring terms to help patients understand their health data.",
+  "requestFramePermissions": []
+}
